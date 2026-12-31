@@ -1,6 +1,6 @@
 # Data S1 — but-cgm-24h-rhythm-ac
 
-Code and example data for: *[manuscript title]*. J Diabetes Sci Technol (submitted).
+Code and example data for: *Autocorrelation Metrics of Continuous Glucose Monitoring Are Independent of the 24-Hour Baseline Glucose Rhythm: A Bayesian State-Space Analysis With an Open-Source Implementation*. J Diabetes Sci Technol (submitted).
 
 Repository: https://github.com/kzhkskgc-ux/but-cgm-24h-rhythm-ac · Archive: Zenodo doi:10.5281/zenodo.25828252
 
