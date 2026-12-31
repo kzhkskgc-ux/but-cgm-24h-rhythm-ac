@@ -2,7 +2,7 @@
 
 Code and example data for: *[manuscript title]*. J Diabetes Sci Technol (submitted).
 
-Repository: https://github.com/kzhkskgc-ux/but-cgm-24h-rhythm-ac · Archive: Zenodo doi:[Zenodo DOI]
+Repository: https://github.com/kzhkskgc-ux/but-cgm-24h-rhythm-ac · Archive: Zenodo doi:10.5281/zenodo.25828252
 
 ## What it does
 
