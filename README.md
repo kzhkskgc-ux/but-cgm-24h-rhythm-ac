@@ -2,7 +2,7 @@
 
 Code and example data for: *Short-Lag Autocorrelation Metrics of Continuous Glucose Monitoring in Relation to the 24-Hour Baseline Glucose Rhythm and Meal-Response Kinetics*. J Diabetes Sci Technol (submitted).
 
-Repository: https://github.com/kzhkskgc-ux/but-cgm-24h-rhythm-ac · Archive: Zenodo doi:10.5281/zenodo.25828252
+Repository: https://github.com/kzhkskgc-ux/but-cgm-24h-rhythm-ac · Archive: Zenodo doi:10.5281/zenodo.25828251 (all versions)
 
 ## What it does
 
